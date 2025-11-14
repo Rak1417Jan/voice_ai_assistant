@@ -87,15 +87,4 @@ You can customize the bot's behavior by modifying the following settings in `con
 - **API errors**: Verify your API keys are correct and have sufficient credits
 - **Google Docs integration**: Make sure the service account has edit permissions on the Google Doc
 
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Acknowledgments
-
-- [OpenAI](https://openai.com/) for the powerful language models
-- [ElevenLabs](https://elevenlabs.io/) for high-quality text-to-speech
-- [Google Docs API](https://developers.google.com/docs/api) for document integration
-
-[![IMAGE ALT TEXT](https://img.youtube.com/vi/Nyo5m_glZXs/0.jpg)](https://www.youtube.com/watch?v=Nyo5m_glZXs)
 
